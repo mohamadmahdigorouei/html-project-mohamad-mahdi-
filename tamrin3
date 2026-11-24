@@ -1,0 +1,11 @@
+<?php
+$student = array(
+    "name" ="mahdi",
+    "age" =22,
+    "field" ="Computer"
+);
+
+echo $student["name"] . "<br>";
+echo $student["age"] . "<br>";
+echo $student["field"];
+?>
