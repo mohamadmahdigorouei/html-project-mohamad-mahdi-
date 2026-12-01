@@ -1,0 +1,19 @@
+<?php
+$cars = array("Pride", "Peugeot 206", "Samand", "Tiba", "Dena");
+?>
+
+<table border="1">
+    <tr>
+        <th>ردیف</th>
+        <th>نام خودرو</th>
+    </tr>
+
+    <?php
+    for ($i = 0; $i < 5; $i++) {
+        echo "<tr>";
+        echo "<td>" . ($i + 1) . "</td>";
+        echo "<td>" . $cars[$i] . "</td>";
+        echo "</tr>";
+    }
+    ?>
+</table>
